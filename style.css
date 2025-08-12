@@ -1,0 +1,104 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: "Libertinus Serif", serif;
+}
+
+header{
+    background-color: rgb(176, 131, 218);
+    padding: 10px;
+    height: 50px;
+}
+.head{
+    color: rgb(51, 11, 88);
+    text-shadow: 2px 4px 6px black;
+    justify-content: space-around;
+    display: flex;
+}
+
+video{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.row{
+    background-color: rgba(154, 114, 192, 0.522);
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.col{
+    background-color: rgba(124, 0, 241, 0.522);
+    width: 300px;
+    height: 400px;
+    margin: 10px;
+}
+
+img{
+    width: 200px;
+    height: 250px;
+    padding: 30px;
+}
+
+img:hover{
+    transform: scale(1.1);
+}
+
+.col:hover{
+    box-shadow: 2px 4px 6px black;
+}
+
+h2{
+    color: white;
+    text-align: center;
+    font-style: oblique;
+}
+
+h4{
+    margin-left: 10px;
+}
+
+span{
+    color: red;
+}
+
+button{
+    width: 100px;
+    padding: 5px;
+    margin-left: 150px;
+    background-color: rgb(188, 145, 228);
+    color: black;
+    cursor: pointer;
+}
+
+footer{
+    background-color: rgb(194, 152, 233);
+    width: 100%;
+    height: 200px;
+}
+
+footer h1{
+    text-align: center;
+    color: blueviolet;
+    text-decoration: underline;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+footer h4{
+    color: rgb(67, 18, 111);
+    font-size: medium;
+    margin: 5px;
+}
+
+.footer p{
+    margin: 10px;
+}
